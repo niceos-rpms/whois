@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rfc1036/whois"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "whois",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "whois"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.5.23-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "058d6fa85857830ac902478f9093c03671c88e5eb28a17b661b90331f0b759d5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "21ccabb7988c16ea5d5e97c6a2e398679701d977c9f041f89c10b9ed0dc9062b"
+        }
+      ],
+      "purl": "pkg:rpm/whois@5.5.23-1",
+      "type": "library",
+      "version": "5.5.23-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "35c04e46bd8435f46e446a817728b5fae2f0a389033a9383e5e20bb6e8fba14a"
+        }
+      ],
+      "name": "whois_5.5.23.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://ftp.debian.org/debian/pool/main/w/whois/whois_5.5.23.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "whois_5.5.23.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rfc1036/whois"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "whois",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "whois"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5.5.23-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "058d6fa85857830ac902478f9093c03671c88e5eb28a17b661b90331f0b759d5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "21ccabb7988c16ea5d5e97c6a2e398679701d977c9f041f89c10b9ed0dc9062b"
+        }
+      ],
+      "purl": "pkg:rpm/whois@5.5.23-1",
+      "type": "library",
+      "version": "5.5.23-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

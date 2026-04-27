@@ -1,0 +1,106 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:rfc1036:whois:*:*:*:*:*:*:*:*",
+      "reason": "github rfc1036/whois"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:whois:whois:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "openssl-devel",
+      "perl",
+      "pkg-config",
+      "xz-devel"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/whois@5.5.23-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "21ccabb7988c16ea5d5e97c6a2e398679701d977c9f041f89c10b9ed0dc9062b",
+  "metadata_format": 2,
+  "package_dir": "whois",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/whois.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "whois_5.5.23.tar.xz",
+        "gost12": "41fc8df5d6fff9db299b8d2239fe0c1e836e3ff1615a9e68c1c9427fc3befe96",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "whois_5.5.23.tar.xz",
+        "remote_url": "https://ftp.debian.org/debian/pool/main/w/whois/whois_5.5.23.tar.xz",
+        "sha256": "35c04e46bd8435f46e446a817728b5fae2f0a389033a9383e5e20bb6e8fba14a",
+        "size": 90920,
+        "token": "https://ftp.debian.org/debian/pool/main/w/whois/whois_5.5.23.tar.xz",
+        "wanted": "whois_5.5.23.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "5.5.23-1",
+    "gost12": "1d0e5d2d63c68229f080df7260871e1fabe725396d11ee4d591ac2e1a8437e21",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "whois",
+    "preprocessed_sha256": "a14cf215897747f921f982e5f0cf0ae0cbc0381c0e1fbbe983d4b09dc2952d67",
+    "release": "1",
+    "sha256": "058d6fa85857830ac902478f9093c03671c88e5eb28a17b661b90331f0b759d5",
+    "summary": "A tool to retrieve information about domain and IP address owners",
+    "url": "https://github.com/rfc1036/whois",
+    "version": "5.5.23"
+  },
+  "upstream_hints": {
+    "github": [
+      "rfc1036/whois"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "ftp.debian.org",
+      "github.com"
+    ]
+  }
+}
