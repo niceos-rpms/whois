@@ -6,16 +6,16 @@
   },
   "items": [
     {
-      "dst_name": "whois_5.5.23.tar.xz",
-      "gost12": "41fc8df5d6fff9db299b8d2239fe0c1e836e3ff1615a9e68c1c9427fc3befe96",
+      "dst_name": "whois-5.6.6.tar.gz",
+      "gost12": "26bcce985cfeb49bc173cc51a7744aeb7635eabf715b95bc2cf9e6f07ba72ae9",
       "index": 0,
       "kind": "Source",
-      "pool_path": "whois_5.5.23.tar.xz",
-      "remote_url": "https://ftp.debian.org/debian/pool/main/w/whois/whois_5.5.23.tar.xz",
-      "sha256": "35c04e46bd8435f46e446a817728b5fae2f0a389033a9383e5e20bb6e8fba14a",
-      "size": 90920,
-      "token": "https://ftp.debian.org/debian/pool/main/w/whois/whois_5.5.23.tar.xz",
-      "wanted": "whois_5.5.23.tar.xz"
+      "pool_path": "whois-5.6.6.tar.gz",
+      "remote_url": "https://github.com/rfc1036/whois/archive/refs/tags/v5.6.6.tar.gz#whois-5.6.6.tar.gz",
+      "sha256": "43d3b3cc64c75e8bd10aee6feff3906e9488ed335076d206e70f3b25bf644969",
+      "size": 110330,
+      "token": "https://github.com/rfc1036/whois/archive/refs/tags/v5.6.6.tar.gz#whois-5.6.6.tar.gz",
+      "wanted": "whois-5.6.6.tar.gz"
     }
   ],
   "lock_format": 2,
@@ -23,10 +23,10 @@
     "dir": "whois",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "5.5.23-1",
+    "evr": "5.6.6-1",
     "name": "whois",
     "release": "1",
-    "version": "5.5.23"
+    "version": "5.6.6"
   },
   "rpmspec_context": {
     "defines": [],
@@ -35,8 +35,8 @@
   },
   "spec": {
     "file": "whois.spec",
-    "gost12": "fcd8d737367d8a7b19ecb968443a32bc7b9e7a1507b147a697194380345b9da6",
-    "preprocessed_sha256": "602fc44c65be9e12ae247e62d6387678101a6bcccb602beeafcbf6e4edd20eaa",
-    "sha256": "fc03915ae9c11a290bac41f50f7820bb92206d9968e696e7e02f6a299c5dca1a"
+    "gost12": "09aae8ceea5dbef4eeab9312c00e3138e1d3eb4f0bf245553c9c8cc368bc5e22",
+    "preprocessed_sha256": "c7ab979850fdf920ccb22ac721b931db12b6273b9f7acadcd8c5b9b041d61c73",
+    "sha256": "b4ac9a4a6e138e3bf0fee6a88274d4d8d33b668757a98eb03989980f8d0a8f79"
   }
 }

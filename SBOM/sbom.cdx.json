@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "5.5.23-1"
+          "value": "5.6.6-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "fc03915ae9c11a290bac41f50f7820bb92206d9968e696e7e02f6a299c5dca1a"
+          "value": "b4ac9a4a6e138e3bf0fee6a88274d4d8d33b668757a98eb03989980f8d0a8f79"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "080eb064a9825f987e6455c14e4a92acaa93b085d2edde2430f1443a7756cd4c"
+          "value": "cceba6f44ffeedec269f0d4f6999bcabfb7d760cea0f3d22720d1f4251b08073"
         }
       ],
-      "purl": "pkg:rpm/whois@5.5.23-1",
+      "purl": "pkg:rpm/whois@5.6.6-1",
       "type": "library",
-      "version": "5.5.23-1"
+      "version": "5.6.6-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "35c04e46bd8435f46e446a817728b5fae2f0a389033a9383e5e20bb6e8fba14a"
+          "content": "43d3b3cc64c75e8bd10aee6feff3906e9488ed335076d206e70f3b25bf644969"
         }
       ],
-      "name": "whois_5.5.23.tar.xz",
+      "name": "whois-5.6.6.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://ftp.debian.org/debian/pool/main/w/whois/whois_5.5.23.tar.xz"
+          "value": "https://github.com/rfc1036/whois/archive/refs/tags/v5.6.6.tar.gz#whois-5.6.6.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "whois_5.5.23.tar.xz"
+          "value": "whois-5.6.6.tar.gz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "5.5.23-1"
+          "value": "5.6.6-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "fc03915ae9c11a290bac41f50f7820bb92206d9968e696e7e02f6a299c5dca1a"
+          "value": "b4ac9a4a6e138e3bf0fee6a88274d4d8d33b668757a98eb03989980f8d0a8f79"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "080eb064a9825f987e6455c14e4a92acaa93b085d2edde2430f1443a7756cd4c"
+          "value": "cceba6f44ffeedec269f0d4f6999bcabfb7d760cea0f3d22720d1f4251b08073"
         }
       ],
-      "purl": "pkg:rpm/whois@5.5.23-1",
+      "purl": "pkg:rpm/whois@5.6.6-1",
       "type": "library",
-      "version": "5.5.23-1"
+      "version": "5.6.6-1"
     },
     "tools": [
       {
