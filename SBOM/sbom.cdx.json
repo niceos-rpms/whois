@@ -27,11 +27,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "058d6fa85857830ac902478f9093c03671c88e5eb28a17b661b90331f0b759d5"
+          "value": "fc03915ae9c11a290bac41f50f7820bb92206d9968e696e7e02f6a299c5dca1a"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "21ccabb7988c16ea5d5e97c6a2e398679701d977c9f041f89c10b9ed0dc9062b"
+          "value": "080eb064a9825f987e6455c14e4a92acaa93b085d2edde2430f1443a7756cd4c"
         }
       ],
       "purl": "pkg:rpm/whois@5.5.23-1",
@@ -94,11 +94,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "058d6fa85857830ac902478f9093c03671c88e5eb28a17b661b90331f0b759d5"
+          "value": "fc03915ae9c11a290bac41f50f7820bb92206d9968e696e7e02f6a299c5dca1a"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "21ccabb7988c16ea5d5e97c6a2e398679701d977c9f041f89c10b9ed0dc9062b"
+          "value": "080eb064a9825f987e6455c14e4a92acaa93b085d2edde2430f1443a7756cd4c"
         }
       ],
       "purl": "pkg:rpm/whois@5.5.23-1",

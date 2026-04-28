@@ -36,13 +36,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
+    "has_changes": true,
     "sources_added": 0,
     "sources_changed_same_name": 0,
     "sources_removed": 0,
-    "spec_changed": false
+    "spec_changed": true
   },
-  "lock_sha256": "21ccabb7988c16ea5d5e97c6a2e398679701d977c9f041f89c10b9ed0dc9062b",
+  "lock_sha256": "080eb064a9825f987e6455c14e4a92acaa93b085d2edde2430f1443a7756cd4c",
   "metadata_format": 2,
   "package_dir": "whois",
   "package_dir_policy": "spec-basename",
@@ -83,12 +83,12 @@
   "spec": {
     "epoch": null,
     "evr": "5.5.23-1",
-    "gost12": "1d0e5d2d63c68229f080df7260871e1fabe725396d11ee4d591ac2e1a8437e21",
+    "gost12": "fcd8d737367d8a7b19ecb968443a32bc7b9e7a1507b147a697194380345b9da6",
     "license": "GPL-2.0-or-later",
     "name_tag": "whois",
-    "preprocessed_sha256": "a14cf215897747f921f982e5f0cf0ae0cbc0381c0e1fbbe983d4b09dc2952d67",
+    "preprocessed_sha256": "602fc44c65be9e12ae247e62d6387678101a6bcccb602beeafcbf6e4edd20eaa",
     "release": "1",
-    "sha256": "058d6fa85857830ac902478f9093c03671c88e5eb28a17b661b90331f0b759d5",
+    "sha256": "fc03915ae9c11a290bac41f50f7820bb92206d9968e696e7e02f6a299c5dca1a",
     "summary": "A tool to retrieve information about domain and IP address owners",
     "url": "https://github.com/rfc1036/whois",
     "version": "5.5.23"

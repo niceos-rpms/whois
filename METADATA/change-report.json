@@ -1,5 +1,9 @@
 {
-  "actions": [],
+  "actions": [
+    "source_added:whois_5.5.23.tar.xz",
+    "lock_written",
+    "metadata_written"
+  ],
   "diff": {
     "package": "whois",
     "package_fields": {
@@ -42,10 +46,10 @@
     },
     "spec": {
       "changed_vs_dst": false,
-      "changed_vs_lock": false,
-      "dst_sha256": "058d6fa85857830ac902478f9093c03671c88e5eb28a17b661b90331f0b759d5",
+      "changed_vs_lock": true,
+      "dst_sha256": "fc03915ae9c11a290bac41f50f7820bb92206d9968e696e7e02f6a299c5dca1a",
       "exists_in_core": true,
-      "new_sha256": "058d6fa85857830ac902478f9093c03671c88e5eb28a17b661b90331f0b759d5",
+      "new_sha256": "fc03915ae9c11a290bac41f50f7820bb92206d9968e696e7e02f6a299c5dca1a",
       "old_lock_sha256": "058d6fa85857830ac902478f9093c03671c88e5eb28a17b661b90331f0b759d5"
     },
     "spec_file": "whois.spec",
@@ -59,5 +63,5 @@
   },
   "mode": "update",
   "package": "whois",
-  "run_id": "20260427T175349Z"
+  "run_id": "20260428T112155Z"
 }
