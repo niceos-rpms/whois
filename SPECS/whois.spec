@@ -3,7 +3,7 @@ Version:        5.6.6
 Release:        1%{?dist}
 License:        GPL-2.0-or-later
 URL:            https://github.com/rfc1036/whois
-Source0:        https://ftp.debian.org/debian/pool/main/w/%{name}/%{name}_%{version}.tar.xz
+Source0:        https://github.com/rfc1036/whois/archive/refs/tags/v%{version}.tar.gz#%{name}-%{version}.tar.gz
 
 Packager:       NICE SOFT GROUP LLC (ООО "НАЙС СОФТ ГРУПП") 5024245440 <niceos@ncsgp.ru>
 Vendor:         NiceSOFT
@@ -45,7 +45,7 @@ messages.
 сообщения.
 
 %prep
-%autosetup -n %{name}
+%autosetup -n %{name}-%{version}
 
 %build
 %make_build HAVE_LIBIDN2=1 HAVE_ICONV=1 HAVE_CRYPT_GENSALT=1
