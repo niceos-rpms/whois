@@ -1,5 +1,5 @@
 Name:           whois
-Version:        5.5.23
+Version:        5.6.6
 Release:        1%{?dist}
 License:        GPL-2.0-or-later
 URL:            https://github.com/rfc1036/whois
@@ -68,5 +68,10 @@ messages.
 %defattr(-,root,root,-)
 
 %changelog
+* Tue Apr 28 2026 ООО "НАЙС СОФТ ГРУПП" <niceos@ncsgp.ru> - 5.6.6-1
+- EN: - Update whois to 5.6.6 (upstream minor update)
+- RU: - Обновление whois до версии 5.6.6 (мелкое обновление от upstream)
+
+
 * Sat Jan 10 2026 NiceOS Team <niceos@ncsgp.ru> - 5.5.23-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
